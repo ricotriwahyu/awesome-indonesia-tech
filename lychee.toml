@@ -1,0 +1,19 @@
+# Link checker configuration (https://lychee.cli.rs)
+
+max_retries = 3
+timeout = 30
+max_concurrency = 8
+accept = ["200..=299", "429"]
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+# These sites block automated checkers (Cloudflare / bot protection) even though
+# they work in a browser. They are verified by hand when the list is updated.
+exclude = [
+  "^https://medium\\.com/",
+  "^https://data\\.bmkg\\.go\\.id",
+  "^https://id\\.jobstreet\\.com",
+  "^https://glints\\.com/",
+  "^https://www\\.linkedin\\.com/",
+  "^https://buildwithangga\\.com",
+  "^https://licensebuttons\\.net/",
+]
